@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="70%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </radialGradient>
+
+    <!-- Emerald Glow Gradient -->
+    <linearGradient id="emerald-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <!-- Orange/Tangerine Gradient -->
+    <linearGradient id="orange-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+
+    <!-- Trend Arrow Gradient -->
+    <linearGradient id="arrow-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+
+    <!-- Soft Glass Highlights -->
+    <linearGradient id="glass-reflect" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="glow-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg-grad)" stroke="#1e293b" stroke-width="6" />
+
+  <!-- Business Growth Bar Chart (Subtle in Background) -->
+  <g opacity="0.15" fill="#475569">
+    <rect x="130" y="340" width="30" height="50" rx="6" />
+    <rect x="180" y="300" width="30" height="90" rx="6" />
+    <rect x="230" y="240" width="30" height="150" rx="6" />
+    <rect x="280" y="190" width="30" height="200" rx="6" />
+    <rect x="330" y="120" width="30" height="270" rx="6" />
+  </g>
+
+  <!-- Stylized Orange Citrus Slice representing Product & Refreshment -->
+  <g transform="translate(190, 270)" filter="url(#glow-shadow)">
+    <!-- Outer orange rind -->
+    <circle cx="0" cy="0" r="100" fill="url(#orange-grad)" />
+    <!-- Inner rind border -->
+    <circle cx="0" cy="0" r="88" fill="#ffffff" />
+    <!-- Segment background -->
+    <circle cx="0" cy="0" r="78" fill="url(#orange-grad)" />
+    <!-- Citrus Segments -->
+    <path d="M 0 0 L 0 -72 A 72 72 0 0 1 50 -51 Z" fill="#ffedd5" opacity="0.9" stroke="url(#orange-grad)" stroke-width="3" />
+    <path d="M 0 0 L 50 -51 A 72 72 0 0 1 72 0 Z" fill="#ffedd5" opacity="0.9" stroke="url(#orange-grad)" stroke-width="3" />
+    <path d="M 0 0 L 72 0 A 72 72 0 0 1 50 51 Z" fill="#ffedd5" opacity="0.9" stroke="url(#orange-grad)" stroke-width="3" />
+    <path d="M 0 0 L 50 51 A 72 72 0 0 1 0 72 Z" fill="#ffedd5" opacity="0.9" stroke="url(#orange-grad)" stroke-width="3" />
+    <path d="M 0 0 L 0 72 A 72 72 0 0 1 -50 51 Z" fill="#ffedd5" opacity="0.9" stroke="url(#orange-grad)" stroke-width="3" />
+    <path d="M 0 0 L -50 51 A 72 72 0 0 1 -72 0 Z" fill="#ffedd5" opacity="0.9" stroke="url(#orange-grad)" stroke-width="3" />
+    <path d="M 0 0 L -72 0 A 72 72 0 0 1 -50 -51 Z" fill="#ffedd5" opacity="0.9" stroke="url(#orange-grad)" stroke-width="3" />
+    <path d="M 0 0 L -50 -51 A 72 72 0 0 1 0 -72 Z" fill="#ffedd5" opacity="0.9" stroke="url(#orange-grad)" stroke-width="3" />
+    <!-- Center core -->
+    <circle cx="0" cy="0" r="14" fill="#ffffff" />
+  </g>
+
+  <!-- Stylized Juice Cup (Vibrant Green Emerald) representing FreshMix -->
+  <g transform="translate(180, 240)" filter="url(#glow-shadow)">
+    <!-- Straw -->
+    <path d="M 50 -120 L 70 -170" stroke="#f43f5e" stroke-width="18" stroke-linecap="round" />
+    <path d="M 50 -120 L 70 -170" stroke="#ffffff" stroke-width="6" stroke-dasharray="12 12" stroke-linecap="round" />
+
+    <!-- Cup Body -->
+    <path d="M -50 -100 L -35 80 C -30 110 30 110 35 80 L 50 -100 Z" fill="url(#emerald-glow)" />
+    <!-- Cup Rim/Lid -->
+    <rect x="-60" y="-115" width="120" height="20" rx="10" fill="#ffffff" />
+    
+    <!-- Fluid Wave Inside Cup -->
+    <path d="M -43 0 Q -10 -20 20 0 L 37 60 C 35 90 -35 90 -37 60 Z" fill="#10b981" opacity="0.8" />
+
+    <!-- Sparkle Accent on Cup -->
+    <path d="M -20 -40 Q -20 -20 0 -20 Q -20 -20 -20 0 Q -20 -20 -40 -20 Q -20 -20 -20 -40 Z" fill="#ffffff" />
+  </g>
+
+  <!-- Dynamic Upward Growth Marketing Arrow (Neon/Rainbow) -->
+  <g filter="url(#glow-shadow)">
+    <!-- Glow Line -->
+    <path d="M 80 420 Q 180 400 240 310 T 430 110" fill="none" stroke="#a855f7" stroke-width="24" stroke-linecap="round" opacity="0.3" />
+    <!-- Main Arrow Line -->
+    <path d="M 80 420 Q 180 400 240 310 T 430 110" fill="none" stroke="url(#arrow-grad)" stroke-width="14" stroke-linecap="round" />
+    
+    <!-- Arrow Head -->
+    <path d="M 390 100 L 440 100 L 440 150" fill="none" stroke="url(#arrow-grad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Glowing Star Sparkles representing Success & Brand Value -->
+  <g transform="translate(420, 80)" filter="url(#glow-shadow)">
+    <!-- Sparkle 1 -->
+    <path d="M 0 -25 Q 0 0 25 0 Q 0 0 0 25 Q 0 0 -25 0 Q 0 0 0 -25 Z" fill="#fbbf24" />
+  </g>
+  <g transform="translate(320, 260)">
+    <!-- Sparkle 2 (smaller) -->
+    <path d="M 0 -15 Q 0 0 15 0 Q 0 0 0 15 Q 0 0 -15 0 Q 0 0 0 -15 Z" fill="#38bdf8" />
+  </g>
+</svg>
